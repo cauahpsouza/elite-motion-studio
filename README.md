@@ -1,6 +1,12 @@
 # ELITE Motion Studio
 
-![React](https://img.shields.io/badge/React-19-149ECA) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6) ![Remotion](https://img.shields.io/badge/Remotion-4-000000)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![Git LFS](https://img.shields.io/badge/Git_LFS-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 Projeto audiovisual da campanha institucional de 53 anos da ELITE, desenvolvido com React e Remotion. Fotografias oficiais, fontes locais e trilha autorizada compõem sete cenas.
 
@@ -73,3 +79,5 @@ O comando render pode substituir a saída V5. Use outro caminho no CLI para uma 
 - [Licenças e direitos](docs/LICENCAS.md)
 
 Autoria do código registrada no histórico Git. Marca e materiais pertencem aos respectivos titulares; a disponibilidade no repositório não concede direitos de reutilização. Projeto declarado como UNLICENSED. Licenças das fontes preservadas em public/assets/fontes/.
+
+Desenvolvido por [Cauã Souza](https://github.com/cauahpsouza).
