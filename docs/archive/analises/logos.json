@@ -1,0 +1,56 @@
+[
+  {
+    "file": "materiais\\logos\\91d7deb4-8b30-4577-8abc-2517c807a486.png",
+    "format": "PNG",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "extrema": [
+      [
+        52,
+        255
+      ],
+      [
+        52,
+        255
+      ],
+      [
+        51,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ]
+  },
+  {
+    "file": "materiais\\logos\\LOGO NOVA.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "extrema": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ]
+  }
+]

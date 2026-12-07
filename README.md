@@ -1,6 +1,12 @@
-# Revis?o atual: V4
+# Versao atual: V5
 
-Veja `docs/V4.md`. Composi??o atual: 38 segundos, com trilha original autorizada. `npm run render` produz `renders/final/ELITE_53_ANOS_2026_V4.mp4`. A V3 e o registro abaixo permanecem como hist?rico.
+A versao principal e `renders/final/ELITE_53_ANOS_2026_V5.mp4`: 38 segundos, 1080 x 1920, 30 FPS, com a mesma trilha da V4. O codigo atual em `src/` corresponde a V5; `npm run render` aponta para V5.
+
+O original Claude (V2), as finais V3/V4/V5, os catalogos, logos, audios e fotografias estao preservados. A previa V3 fica em `renders/archive/`. Briefings e registros anteriores ficam em `docs/briefings/` e `docs/archive/`. Consulte `docs/SINCRONIZACAO.md` para o inventario e as limitacoes do historico.
+
+## Registro historico da producao V3
+
+O texto abaixo descreve a V3, sem substituir a versao principal V5.
 
 # ELITE — 53 anos de história em movimento
 

@@ -33,7 +33,7 @@
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
     "preview": "remotion render Elite53Anos out/preview.mp4 --scale=0.5 --crf=23 --codec=h264 --pixel-format=yuv420p --color-space=bt709 --concurrency=3 --is-production=false --log=error",
-    "render": "remotion render Elite53Anos renders/final/ELITE_53_ANOS_2026_V4.mp4 --codec=h264 --crf=17 --pixel-format=yuv420p --color-space=bt709 --jpeg-quality=95 --concurrency=3 --log=error",
+    "render": "remotion render Elite53Anos renders/final/ELITE_53_ANOS_2026_V5.mp4 --codec=h264 --crf=17 --pixel-format=yuv420p --color-space=bt709 --jpeg-quality=95 --concurrency=3 --log=error",
     "stills": "remotion render Elite53Anos out/v4-stills --frames=60,150,330,450,525,600,660,720,765,810,870,945,1100 --scale=0.5 --image-format=png --concurrency=3 --is-production=false --log=error"
   },
   "allowScripts": {
