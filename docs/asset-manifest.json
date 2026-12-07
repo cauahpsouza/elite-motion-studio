@@ -1,0 +1,326 @@
+[
+  {
+    "asset": "public/assets/produtos/fitness-roxo.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 FEMININO sem preço-baixa.pdf",
+    "page": 34,
+    "xref": 391,
+    "pixels": [
+      580,
+      830
+    ],
+    "categories": [
+      "fitness",
+      "fotografias-publicitarias"
+    ],
+    "product": "Fotografia editorial; código não inferido",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/treino-masculino.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 22,
+    "xref": 263,
+    "pixels": [
+      583,
+      830
+    ],
+    "categories": [
+      "treinamento",
+      "masculino"
+    ],
+    "product": "Fotografia editorial; código não inferido",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/running-feminino.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 FEMININO sem preço-baixa.pdf",
+    "page": 16,
+    "xref": 153,
+    "pixels": [
+      580,
+      830
+    ],
+    "categories": [
+      "running",
+      "feminino"
+    ],
+    "product": "Fotografia editorial; código não inferido",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/calcao-1050.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 5,
+    "xref": 19,
+    "pixels": [
+      309,
+      724
+    ],
+    "categories": [
+      "futebol",
+      "calcoes-tradicionais"
+    ],
+    "product": "1.050",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/calcao-1051.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 6,
+    "xref": 32,
+    "pixels": [
+      309,
+      727
+    ],
+    "categories": [
+      "futebol",
+      "calcoes-tradicionais"
+    ],
+    "product": "1.051",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/calcao-1052.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 7,
+    "xref": 62,
+    "pixels": [
+      306,
+      724
+    ],
+    "categories": [
+      "futebol",
+      "calcoes-tradicionais"
+    ],
+    "product": "1.052",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/flex-macaquinho.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 FEMININO sem preço-baixa.pdf",
+    "page": 19,
+    "xref": 186,
+    "pixels": [
+      582,
+      830
+    ],
+    "categories": [
+      "fitness",
+      "tecnologias"
+    ],
+    "product": "129.411 — FLEX / MULTISPORT, página 19",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/dry-camiseta.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 53,
+    "xref": 707,
+    "pixels": [
+      584,
+      830
+    ],
+    "categories": [
+      "masculino",
+      "tecnologias"
+    ],
+    "product": "135.556 — DRY LINE, fotografia associada na página 53",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/aero-running.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 34,
+    "xref": 438,
+    "pixels": [
+      306,
+      723
+    ],
+    "categories": [
+      "running",
+      "tecnologias"
+    ],
+    "product": "31.537 — AERO / FLEX / MULTISPORT aplicados ao short",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/hidro.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 FEMININO sem preço-baixa.pdf",
+    "page": 52,
+    "xref": 622,
+    "pixels": [
+      593,
+      830
+    ],
+    "categories": [
+      "hidro",
+      "tecnologias"
+    ],
+    "product": "119.389 — HIDRO / MULTISPORT, fotografia associada na página 52",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/inverno-casal.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 79,
+    "xref": 1010,
+    "pixels": [
+      584,
+      830
+    ],
+    "categories": [
+      "inverno",
+      "fotografias-publicitarias"
+    ],
+    "product": "Fotografia editorial; código não inferido",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/kids-dupla.jpeg",
+    "source": "materiais/catalogos/Catalogo KIDS - VERAO INVERNO 26 sem preço.pdf",
+    "page": 13,
+    "xref": 188,
+    "pixels": [
+      584,
+      834
+    ],
+    "categories": [
+      "kids"
+    ],
+    "product": "Fotografia editorial; código não inferido",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/plus-feminino.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 FEMININO sem preço-baixa.pdf",
+    "page": 32,
+    "xref": 380,
+    "pixels": [
+      306,
+      724
+    ],
+    "categories": [
+      "plus-size",
+      "feminino",
+      "tecnologias"
+    ],
+    "product": "129.483 top / 129.488 legging — UV50+ / FLEX / MULTISPORT para o top",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/produtos/plus-masculino.jpeg",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 21,
+    "xref": 250,
+    "pixels": [
+      306,
+      723
+    ],
+    "categories": [
+      "plus-size",
+      "masculino"
+    ],
+    "product": "23.291 bermudão / camiseta exibida na foto",
+    "treatment": "Extração binária original, sem retoque. Recorte de enquadramento apenas na composição."
+  },
+  {
+    "asset": "public/assets/logos/elite-oficial.png",
+    "source": "materiais/logos/LOGO NOVA.png",
+    "crop_pixels": [
+      190,
+      195,
+      1375,
+      730
+    ],
+    "treatment": "Somente recorte de margens transparentes. RGBA e desenho original preservados."
+  },
+  {
+    "asset": "public/assets/logos/simbolo-oficial.png",
+    "source": "materiais/logos/91d7deb4-8b30-4577-8abc-2517c807a486.png",
+    "crop_pixels": [
+      0,
+      315,
+      1024,
+      660
+    ],
+    "treatment": "Somente recorte de margens transparentes. RGBA e desenho original preservados."
+  },
+  {
+    "asset": "public/assets/tecnologias/aero.png",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 2,
+    "xref": 4,
+    "crop_pixels": [
+      688,
+      96,
+      829,
+      224
+    ],
+    "treatment": "Recorte do pictograma, nome e assinatura originais; fundo neutralizado por máscara cromática azul."
+  },
+  {
+    "asset": "public/assets/tecnologias/dry-line.png",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 2,
+    "xref": 4,
+    "crop_pixels": [
+      927,
+      103,
+      1055,
+      224
+    ],
+    "treatment": "Recorte do pictograma, nome e assinatura originais; fundo neutralizado por máscara cromática azul."
+  },
+  {
+    "asset": "public/assets/tecnologias/flex.png",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 2,
+    "xref": 4,
+    "crop_pixels": [
+      695,
+      354,
+      826,
+      477
+    ],
+    "treatment": "Recorte do pictograma, nome e assinatura originais; fundo neutralizado por máscara cromática azul."
+  },
+  {
+    "asset": "public/assets/tecnologias/uv50.png",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 2,
+    "xref": 4,
+    "crop_pixels": [
+      927,
+      351,
+      1065,
+      472
+    ],
+    "treatment": "Recorte do pictograma, nome e assinatura originais; fundo neutralizado por máscara cromática azul."
+  },
+  {
+    "asset": "public/assets/tecnologias/multisport.png",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 2,
+    "xref": 4,
+    "crop_pixels": [
+      695,
+      599,
+      840,
+      723
+    ],
+    "treatment": "Recorte do pictograma, nome e assinatura originais; fundo neutralizado por máscara cromática azul."
+  },
+  {
+    "asset": "public/assets/tecnologias/hidro.png",
+    "source": "materiais/catalogos/Catalogo VERAO INVERNO 26 MASCULINO sem preço- baixa.pdf",
+    "page": 2,
+    "xref": 4,
+    "crop_pixels": [
+      927,
+      597,
+      1070,
+      719
+    ],
+    "treatment": "Recorte do pictograma, nome e assinatura originais; fundo neutralizado por máscara cromática azul."
+  }
+]
