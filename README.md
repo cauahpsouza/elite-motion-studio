@@ -8,7 +8,7 @@ Projeto audiovisual da campanha institucional de 53 anos da ELITE, desenvolvido 
 
 [Assistir V5](renders/final/ELITE_53_ANOS_2026_V5.mp4)
 
-![Frames reais da V5](docs/archive/validação/v5-check-final.jpg)
+![Frames reais da V5](docs/archive/validacao/v5-check-final.jpg)
 
 ## Arquitetura
 
