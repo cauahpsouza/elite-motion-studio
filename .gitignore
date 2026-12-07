@@ -15,3 +15,17 @@ build/
 .remotion/
 tmp/
 *.log
+
+# Local development instructions and historical working notes
+.agents/
+.claude/
+.codex/
+.cursor/
+.aider/
+AGENTS.md
+CLAUDE.md
+BRIEFING.md
+PROMPTS.md
+skills-lock.json
+docs/briefings/
+docs/SINCRONIZACAO.md

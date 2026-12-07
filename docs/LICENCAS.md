@@ -1,5 +1,3 @@
-Atualiza??o V4: o usu?rio confirmou expressamente a autoriza??o institucional da trilha original. Ela foi inclu?da na V4. O texto abaixo registra a situa??o anterior da V3.
-
 # Licenças e direitos
 
 Consulta em 7 de dezembro de 2026. Nenhuma compra, assinatura ou ativação paga realizada.
@@ -21,7 +19,7 @@ Barlow Condensed Bold e Inter: repositório oficial Google Fonts, SIL Open Font 
 
 ## Materiais oficiais e áudio
 
-Materiais fornecidos e processamento autorizado pelo usuário. Não houve verificação independente da cadeia de direitos das fotografias/modelos. Originais intactos em `materiais/`; sem banco de imagens ou geração de produtos/pessoas. O áudio AAC anterior não veio acompanhado de crédito ou licença e não foi reutilizado. Prévia e master são silenciosos.
+Materiais fornecidos e processamento autorizado pelo usuário. Não houve verificação independente da cadeia de direitos das fotografias/modelos. Originais intactos em `materiais/`; sem banco de imagens ou geração de produtos/pessoas. A V3 foi entregue sem som. A trilha original foi expressamente autorizada para uso institucional em 7 de dezembro de 2026 e integrada nas V4 e V5. A autoria musical permanece sem identificação nos materiais fornecidos.
 
 ## Ferramentas auxiliares
 

@@ -1,8 +1,10 @@
+# Registro historico da V3
+
 # Produção — 7 de dezembro de 2026
 
 ## Ambiente
 
-Repositório e remote existentes preservados. Git LFS 3.8.1; seis materiais oficiais já materializados. Node 26.14.0, npm 11.21.3, Remotion 4.0.549, React 19.3.1 e TypeScript 5.9.3. Adicionado `@remotion/fonts` na versão do Remotion. Skills oficiais já instaladas em `.agents/skills/`.
+Repositório e remote existentes preservados. Git LFS 3.8.1; seis materiais oficiais já materializados. Node 26.14.0, npm 11.21.3, Remotion 4.0.549, React 19.3.1 e TypeScript 5.9.3. Adicionado `@remotion/fonts` na versão do Remotion.
 
 O Python MSYS do PATH não possuía pip. Foi criado CPython 3.12.16 isolado com PyMuPDF, Pillow e NumPy. Um FFmpeg completo foi instalado localmente porque o FFmpeg do Remotion tem filtros e muxers reduzidos. Ferramentas ficam fora do versionamento.
 

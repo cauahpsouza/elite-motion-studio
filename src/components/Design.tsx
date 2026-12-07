@@ -205,45 +205,6 @@ export const Label: React.FC<{
   </Interactive.Div>
 );
 
-export const TechIcon: React.FC<{
-  id: string;
-  left: number;
-  top: number;
-  width?: number;
-  white?: boolean;
-}> = ({ id, left, top, width = 170, white = false }) => (
-  <CanvasImage
-    src={staticFile(`assets/tecnologias/${id}.png`)}
-    style={{
-      position: "absolute",
-      left,
-      top,
-      width,
-      height: "auto",
-      objectFit: "contain",
-      filter: white ? "brightness(0) invert(1)" : undefined,
-    }}
-  />
-);
-
-export const DiagonalCut: React.FC<{ at: number; color?: string }> = ({
-  at,
-  color = palette.paper,
-}) => {
-  const f = useCurrentFrame();
-  if (f < at || f > at + 30) return null;
-  return (
-    <AbsoluteFill
-      style={{
-        backgroundColor: color,
-        opacity: 0.12 * Math.sin((Math.PI * (f - at)) / 30),
-        translate: `${interpolate(f, [at, at + 30], [-1500, 1500], { ...clamp, easing: Easing.inOut(Easing.cubic) })}px 0`,
-        clipPath: "polygon(48% 0,62% 0,38% 100%,24% 100%)",
-      }}
-    />
-  );
-};
-
 export const PaceLines: React.FC<{ stop?: number }> = ({ stop = 10000 }) => {
   const frame = Math.min(useCurrentFrame(), stop);
   return (
